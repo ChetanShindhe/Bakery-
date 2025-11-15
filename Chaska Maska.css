@@ -1,0 +1,31 @@
+body {
+    background-image: url("chaska maska.jpeg");
+    background-size: middle;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    margin: 0;
+    padding: 60px;
+}
+
+h1{
+    color: black;
+    font-size: 60px;
+    text-align: center;
+    margin: 0;
+    padding: 15px;
+}
+
+
+p{
+    color: rgb(218, 5, 68);
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+
+li{
+   font-size: 20px;
+   line-height: 1.6;
+   max-width: 800px;
+   margin: 20px auto;
+}

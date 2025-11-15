@@ -1,0 +1,33 @@
+body {
+    background-image: url("chocloate cake.jpeg");
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    margin: 0;
+    padding: 60px;
+}
+
+h1{
+    color: aqua;
+    font-size: 60px;
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+}
+
+li{
+    color: white;
+}
+
+P {
+    color: rgb(230, 0, 161);
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+li{
+   color: orangered;
+   font-size: 20px;
+   line-height: 1.6;
+   max-width: 800px;
+   margin: 20px auto;
+}

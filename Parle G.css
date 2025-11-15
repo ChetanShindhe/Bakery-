@@ -1,0 +1,29 @@
+body {
+    background-image: url("parle g.jpeg");
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    margin: 0;
+    padding: 60px;
+}
+
+h1{
+    color: black;
+    font-size: 60px;
+    text-align: center;
+    margin: 0;
+    padding: 10px;
+}
+
+p {
+    color: rgb(0, 195, 255);
+    font-size: 30px;
+    margin-top: 15px;
+}
+
+li{
+    color: rgb(0, 0, 0);
+   font-size: 20px;
+   line-height: 1.6;
+   max-width: 800px;
+   margin: 20px auto;
+}
